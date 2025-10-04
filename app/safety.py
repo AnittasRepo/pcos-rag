@@ -1,0 +1,1 @@
+"BLOCKLIST = ['unsafe', 'example']" 
